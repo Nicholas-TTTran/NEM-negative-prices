@@ -51,7 +51,7 @@ Each 5-minute price is set by the offer of the last generator needed to meet dem
 - **Queensland's winter peak:** possible mild, sunny winters keep solar output high while demand stays low, and summer air conditioning absorbs the midday solar.
 - **Southern winter low:** shorter days, weaker sun and heating demand.
 
-## Open questions and next steps
+### Open questions and next steps
 
 - Is the spring peak driven by lower demand?
 - Do the seasonal patterns repeat in other years, including the November dip and Tasmania's September spike?
